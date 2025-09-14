@@ -1,0 +1,64 @@
+<head>
+    <link rel="stylesheet" href="index.css" type="text/css"> <!-- Links html to css -->
+        <title> A Guide to Alto Saxophone</title>
+    <link rel="icon" href="favicon.png" type="favicon"> <!-- The tab icon (this same for all pages in this website) -->
+
+</head>
+
+<body style="background-color:#ffe5bd;"> <!-- Changes the colour of the background to yellow -->
+ 
+        <h1> A Guide to Alto Saxophone</h1>
+
+    <div class="container"> <!-- A container that lets me rearrange the order the image and text are displayed -->
+
+        <div class="img"> <!-- Specifies the image is in the container and lets me change it seperately without effecting the other images -->
+            <img src="saxflower.jpg" alt="picture of saxophone up close">
+        </div>
+
+        <div class="text"> <!-- Specifies the text is in the container and lets me change it seperately without effecting other texts -->
+            <p>Welcome to A Guide to Alto Saxophone!!! <br> <br>
+                This guide is intended for YOU to learn about the saxophone and this guide has been equipped with <br>
+                some beginner tips for you to learn. :D <br> <br>
+                To access the navigational menu, please press the > button on the bottom left 
+                and < to close it if you wish to stay on this page <br> <br>
+                ps. You won't be able to return to this page through the sidebar
+            </p>
+        </div>
+
+    </div>
+
+    <div id="mySidebar" class="sidebar"> <!-- Makes a new div for my sidebar -->
+        <button class="openbtn" onclick="openNav()">></button> <!-- Button for opening the sidebar -->
+        <button class="closebtn" onclick="closeNav()"><</button> <!-- Button for closing the sidebar -->
+
+            <a href="getting-started.html">Getting Started</a>
+
+            <a href="fingering-chart.html">Fingering Chart</a>
+
+            <a href="techniques.html">Techniques</a>
+
+            <br>
+
+            <a href="about-page.html">About Page</a>
+
+            <a href="contact-information.html">Contact Information</a>
+
+            <img src="sidebaricon.png">
+
+    </div>
+
+    <script> 
+        function openNav() {
+            document.getElementById("mySidebar").style.width = "500px";
+            document.getElementById("main").style.marginLeft = "500px";
+        }
+
+        function closeNav() {
+            document.getElementById("mySidebar").style.width = "80px";
+            document.getElementById("main").style.marginLeft= "80px";
+        }
+    </script> <!-- Non-html code that opens and closes the sidebar by changing the width and margins -->
+
+</body>
+
+

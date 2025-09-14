@@ -1,0 +1,139 @@
+@import url(https://fonts.googleapis.com/css?family=Schoolbell);/*adds a new type of font*/
+
+h1{
+    color: rgb(255, 205, 128);/*changes the colour of the text*/
+    background-color:rgb(116, 166, 175);/*changes the colour of the background*/
+    background-position: center;/*aligns the position of the background*/
+    text-align: center;/*aligns the text*/
+    border-radius: 10px;/*rounds the border*/
+    font-size: 50px;/*determines the size of text*/
+    font-family:"Schoolbell";/*sets the font to schoolbell*/
+    margin: 30px 30px 30px 30px;/*how far an element is to other objects in the order of 'up, right, down, left'*/
+    max-width:none;/*how wide the element is allowed to go*/
+    max-height:none;/*how tall the element is allowed to go*/
+    margin-left: 120px;/*specifies the left side is further from other objects*/
+}
+
+p{
+    background-color:#fff6e8;
+    border-radius: 10px;
+    text-align: center;
+    color:#74a6af;
+    font-size: 20px;
+    text-align: center;
+    font-family:"Schoolbell";
+    width:600px;/*how wide an element is*/
+    padding-bottom: 230px;/*extra padding from the bottom (colour is determined by background colour)*/
+    padding-top: 230px;/*extra padding from the top (colour is determined by background colour)*/
+    padding-left: 100px;/*extra padding from the left (colour is determined by background colour)*/
+    padding-right: 100px;/*extra padding from the right (colour is determined by background colour)*/
+}
+
+.container {
+ display:grid;/*how items within the element is displayed*/
+ align-items: center; /*where items are displayed*/
+ grid-template-columns:auto auto; /*specifies the space each item takes up*/
+ column-gap:5px;/*gap between the items*/
+}
+
+img {
+  max-width: 100%;
+  max-height:100%;
+  display: block;
+  border: 10px 10px 10px 10px;
+  border-color: #fff6e8;
+  border-radius: 10px;
+  margin-left: 200px;
+}
+
+
+.sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;/*position on the z axis*/
+  top: 0;/*how far an edge is from the top*/
+  left: 0;/*how far an edge is from the left*/
+  background-color: #a2cad1;
+  overflow-x: hidden;/*excess elements get filtered out*/
+  transition: 0.5s;/*speed at which the sidebar shrinks*/
+  padding-top: 60px;
+  width: 80px;
+}
+
+.sidebar a {
+  text-decoration: none;/*decorations applied to a text*/
+  font-size: 25px;
+  color: #ffe5bd;
+  display: block;
+  transition: 0.3s;
+  font-family:"Schoolbell";
+  padding: 20px 0 20px 0;
+  text-align: center;
+  background-color: #74a6af;
+  border-radius: 10px;
+  margin: 20px 20px 20px 20px;
+  overflow:visible;
+  margin-left: 80px ;
+  margin-top: 0px;
+  width: 400px;
+}
+
+.sidebar a:hover {
+  color: #fff6e8;
+}
+
+.sidebar .closebtn {
+  font-size: 50px;
+  cursor: pointer;/*the cursor when you hover over the element*/
+  background-color: transparent;
+  color: #74a6af;
+  border: none;
+  position:absolute;
+  margin-left: 20px;
+  top: 770px;
+  right: 25px;
+  font-size: 50px;
+  margin-left: 0px;
+  background-color: transparent;
+  overflow: hidden;
+}
+
+.sidebar .openbtn {
+  font-size: 50px;
+  cursor: pointer;
+  background-color: transparent;
+  color: #74a6af;
+  border: none;
+  position:absolute;
+  margin-left: 20px;
+  top: 730px;
+  right: 25px;
+  font-size: 50px;
+  margin-left: 0px;
+  background-color: transparent;
+  overflow: hidden;/*extra ce*/
+}
+
+.sidebar .openbtn:hover {
+  background-color:transparent; /*the background remains transparent even when hovered over*/
+}
+
+.sidebar img{
+  max-width: 250px;
+  border: 10px 10px 10px 10px;
+  border-color: #fff6e8;
+  border-radius: 10px;
+  margin-left: 125px;
+}
+
+#main {
+  transition: margin-left .2s; /*speed at which the left margin shrinks and expands*/
+  padding: 0px;
+}
+
+/* On smaller screens, where height is less than 450px, change the style of the sidenav (less padding and a smaller font size) */
+@media screen and (max-height: 450px) {
+  .sidebar {padding-top: 15px;}
+  .sidebar a {font-size: 18px;}
+}

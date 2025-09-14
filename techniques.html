@@ -1,0 +1,70 @@
+<head>
+    <link rel="stylesheet" href="techniques.css" type="text/css"> <!-- Links html to css -->
+        <title> A Guide to Alto Saxophone</title>
+    <link rel="icon" href="favicon.png" type="favicon"> <!-- The tab icon (this same for all pages in this website) -->
+
+</head>
+
+<body style="background-color:#ffe5bd;"> <!-- Changes the colour of the background to yellow -->
+ 
+        <h1> Techniques </h1>
+
+
+        <p>Saxophone techniques and other musical technqiues are used in order to enhance your sound<br> <br>
+        common techniques include Tonguing <br> [when you use your tongue to stop the airflow to the mouthpiece] <br>
+        <audio controls>
+            <source src="tonguing.mp3" type="audio/ogg">
+            <source src="tonguing.mp3" type="audio/mpeg">
+        </audio>
+        <br> <br>
+
+        Vibrato <br> [where you open and close your jaw around the mouthpiece to create a shaking sound]<br> <br>
+        <audio controls>
+            <source src="vibrato.mp3" type="audio/ogg">
+            <source src="vibrato.mp3" type="audio/mpeg">
+        </audio>
+        <br> <br>
+        
+        and Growl [where you hum, sing or scream into the saxophone to break the sound wave quality] <br> <br>
+        <audio controls>
+            <source src="growl.mp3" type="audio/ogg">
+            <source src="growl.mp3" type="audio/mpeg">
+        </audio>
+        <br> <br>
+        </p>
+
+
+
+    <div id="mySidebar" class="sidebar"> <!-- Makes a new div for my sidebar -->
+        <button class="openbtn" onclick="openNav()">></button> <!-- Button for opening the sidebar -->
+        <button class="closebtn" onclick="closeNav()"><</button>  <!-- Button for closing the sidebar -->
+
+            <a href="getting-started.html">Getting Started</a>
+
+            <a href="fingering-chart.html">Fingering Chart</a>
+
+            <a href="techniques.html">Techniques</a>
+
+            <br>
+
+            <a href="about-page.html">About Page</a>
+
+            <a href="contact-information.html">Contact Information</a>
+            
+            <img src="sidebaricon.png">
+
+    </div>
+
+    <script>
+        function openNav() {
+            document.getElementById("mySidebar").style.width = "500px";
+            document.getElementById("main").style.marginLeft = "500px";
+        }
+
+        function closeNav() {
+            document.getElementById("mySidebar").style.width = "80px";
+            document.getElementById("main").style.marginLeft= "80px";
+        }
+    </script> <!-- Non-html code that opens and closes the sidebar by changing the width and margins -->
+
+</body>

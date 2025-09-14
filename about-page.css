@@ -1,0 +1,122 @@
+@import url(https://fonts.googleapis.com/css?family=Schoolbell);
+
+h1{
+    color: rgb(255, 205, 128);
+    background-color:rgb(116, 166, 175);
+    background-position: center;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 50px;
+    font-family:"Schoolbell";
+    margin: 30px 30px 30px 30px;
+    max-width:none;
+    max-height:none;
+    margin-left: 120px;
+}
+
+p{
+    background-color:#fff6e8;
+    border-radius: 10px;
+    text-align: center;
+    color:#74a6af;
+    font-size: 20px;
+    text-align: center;
+    font-family:"Schoolbell";
+    width:600px;
+    padding-bottom: 270px;
+    padding-top: 270px;
+    padding-left: 200px;
+    padding-right: 200px;
+    margin:auto;
+}
+
+.sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #a2cad1;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+  width: 80px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  font-size: 25px;
+  color: #ffe5bd;
+  display: block;
+  transition: 0.3s;
+  font-family:"Schoolbell";
+  padding: 20px 0 20px 0;
+  text-align: center;
+  background-color: #74a6af;
+  border-radius: 10px;
+  margin: 20px 20px 20px 20px;
+  overflow:visible;
+  margin-left: 80px ;
+  margin-top: 0px;
+  width: 400px;
+}
+
+.sidebar a:hover {
+  color: #fff6e8;
+}
+
+.sidebar .closebtn {
+  font-size: 50px;
+  cursor: pointer;
+  background-color: transparent;
+  color: #74a6af;
+  border: none;
+  position:absolute;
+  margin-left: 20px;
+  top: 770px;
+  right: 25px;
+  font-size: 50px;
+  margin-left: 0px;
+  background-color: transparent;
+  overflow: hidden;
+}
+
+.sidebar .openbtn {
+  font-size: 50px;
+  cursor: pointer;
+  background-color: transparent;
+  color: #74a6af;
+  border: none;
+  position:absolute;
+  margin-left: 20px;
+  top: 730px;
+  right: 25px;
+  font-size: 50px;
+  margin-left: 0px;
+  background-color: transparent;
+  overflow: hidden;
+}
+
+.sidebar .openbtn:hover {
+  background-color:transparent;
+}
+
+.sidebar img{
+  max-width: 250px;
+  border: 10px 10px 10px 10px;
+  border-color: #fff6e8;
+  border-radius: 10px;
+  margin-left: 125px;
+}
+
+#main {
+  transition: margin-left .2s;
+  padding: 0px;
+}
+
+/* On smaller screens, where height is less than 450px, change the style of the sidenav (less padding and a smaller font size) */
+@media screen and (max-height: 450px) {
+  .sidebar {padding-top: 15px;}
+  .sidebar a {font-size: 18px;}
+}
